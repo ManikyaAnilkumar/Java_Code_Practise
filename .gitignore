@@ -1,0 +1,11 @@
+# Eclipse project files
+.metadata/
+*.log
+*.tmp
+*.bak
+*.swp
+.settings/
+bin/
+target/
+.classpath
+.project
